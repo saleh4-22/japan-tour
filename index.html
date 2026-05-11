@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JapanTour | Experience the Land of the Rising Sun</title>
+    <meta name="description" content="Book your dream trip to Japan. Explore Kyoto, Tokyo, and more with our premium guided tours.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">Japan<span>Tour</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#tours">Tours</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('hero.png');"></div>
+        <div class="hero-content container">
+            <h1 class="reveal">Explore the Heart of <span>Japan</span></h1>
+            <p class="reveal">Immerse yourself in a blend of ancient traditions and futuristic wonders. Your journey of a lifetime starts here.</p>
+            <div class="hero-btns reveal">
+                <a href="#tours" class="btn primary">Explore Tours</a>
+                <a href="#booking" class="btn secondary">Plan My Trip</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="tours" class="tours section">
+        <div class="container">
+            <h2 class="section-title reveal">Popular Destinations</h2>
+            <div class="tour-grid">
+                <div class="tour-card reveal">
+                    <div class="tour-image" style="background-image: url('kyoto.png');"></div>
+                    <div class="tour-info">
+                        <h3>Traditional Kyoto</h3>
+                        <p>Walk through the historic Gion district and explore serene temples.</p>
+                        <span class="price">From $1,299</span>
+                        <a href="#booking" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="tour-card reveal" style="transition-delay: 0.1s;">
+                    <div class="tour-image" style="background-image: url('tokyo.png');"></div>
+                    <div class="tour-info">
+                        <h3>Neon Tokyo</h3>
+                        <p>Experience the electric energy of Shinjuku and the fashion of Harajuku.</p>
+                        <span class="price">From $1,499</span>
+                        <a href="#booking" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="tour-card reveal" style="transition-delay: 0.2s;">
+                    <div class="tour-image" style="background-image: url('japan_temple.png');"></div>
+                    <div class="tour-info">
+                        <h3>Zen Retreats</h3>
+                        <p>Witness the majestic beauty of Japan's most iconic temples and gardens.</p>
+                        <span class="price">From $999</span>
+                        <a href="#booking" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <h2 class="section-title reveal">Visual Journey</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="japan_food.png" alt="Japanese Cuisine">
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.1s;">
+                    <img src="hero.png" alt="Mount Fuji">
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.2s;">
+                    <img src="kyoto.png" alt="Kyoto Street">
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.3s;">
+                    <img src="tokyo.png" alt="Tokyo Neon">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking section">
+        <div class="container">
+            <!-- Custom Premium Success Overlay -->
+            <div id="custom-success" class="success-overlay" style="display:none;">
+                <div class="success-card">
+                    <div class="success-icon">🌸</div>
+                    <h3>Arigato!</h3>
+                    <p>Your journey to the Heart of Japan begins now. Our specialists will contact you within 24 hours.</p>
+                    <button onclick="location.reload()" class="btn secondary">Plan Another Trip</button>
+                </div>
+            </div>
+
+            <div class="booking-wrapper reveal">
+                <div class="booking-content">
+                    <h2>Ready for Adventure?</h2>
+                    <p>Fill out the form and our travel experts will craft the perfect itinerary for you.</p>
+                </div>
+                <form id="booking-form" class="glass-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required data-fs-field>
+                        <span data-fs-error="name"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required data-fs-field>
+                        <span data-fs-error="email"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination" name="destination" data-fs-field>
+                            <option value="kyoto">Traditional Kyoto</option>
+                            <option value="tokyo">Neon Tokyo</option>
+                            <option value="fuji">Mount Fuji</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Notes</label>
+                        <textarea id="message" name="message" placeholder="Tell us more about your dream trip..." rows="3" data-fs-field></textarea>
+                    </div>
+                    <button type="submit" class="btn primary full-width" data-fs-submit-btn>Reserve Your Spot</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 JapanTour. All rights reserved. Designed with love.</p>
+        </div>
+    </footer>
+
+    <!-- Formspree SDK Integration -->
+    <script>
+        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+        formspree('initForm', { 
+            formElement: '#booking-form', 
+            formId: 'maqvabrz',
+            onSuccess: function() {
+                // Smoothly hide the form wrapper and show our premium success UI
+                const wrapper = document.querySelector('.booking-wrapper');
+                const successUI = document.getElementById('custom-success');
+                
+                wrapper.style.transition = 'opacity 0.5s ease';
+                wrapper.style.opacity = '0';
+                
+                setTimeout(() => {
+                    wrapper.style.display = 'none';
+                    successUI.style.display = 'flex';
+                }, 500);
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <script src="script.js"></script>
+</body>
+</html>
